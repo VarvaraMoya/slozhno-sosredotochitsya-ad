@@ -13,5 +13,7 @@
   --space: 10px;
 }
 @media (width >= 768px) {
-  :root { --space: 20px; }
+  :root {
+    --space: 20px;
+  }
 }
